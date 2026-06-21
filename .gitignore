@@ -1,0 +1,23 @@
+# Python ignores
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+.pytest_cache/
+backend/dev_db.db
+backend/test_db.db
+
+# Node ignores
+node_modules/
+dist/
+.env
+.env.local
+.vscode/
+
+# OS ignores
+Thumbs.db
+Ehthumbs.db
+Desktop.ini
