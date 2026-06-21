@@ -64,7 +64,7 @@ echo Note: Git will open a browser window or prompt you for your GitHub credenti
 echo.
 pause
 
-"%GIT_PATH%" push -u origin main
+"%GIT_PATH%" push -u origin main --force
 
 if %ERRORLEVEL% equ 0 (
     echo.
